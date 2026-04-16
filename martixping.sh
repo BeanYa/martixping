@@ -1,6 +1,6 @@
 #!/bin/bash
 # VPS Cluster Latency Test Script
-# 一键运行: bash < (curl -L https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/martixping.sh) --ipconfig https://your-yaml-url.com/vps_ip.yaml
+# 一键运行: bash < (curl -L https://raw.githubusercontent.com/BeanYa/martixping/master/martixping.sh) --ipconfig <yaml-url>
 
 set -euo pipefail
 
